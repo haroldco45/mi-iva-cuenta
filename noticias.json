@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T05:21:49.112Z",
+ "actualizado": "2026-12-09T19:11:54.738Z",
  "noticias": [
   {
    "titulo": "Cobran hasta $200.000 por una cita en la DIAN para la devolución del IVA de vehículos eléctricos e híbridos en Bucaramanga",
@@ -152,6 +152,12 @@
    "fecha": "2026-12-04T15:15:09.000Z"
   },
   {
+   "titulo": "Carros eléctricos, híbridos y motos podrían perder beneficios tras aprobación en primer debate de la Ley de Rescate Económico",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNaFc5ZU1aWGlXNGdLMlFBOUJLaGRhM2xMRTFXT2dhMGVhUEMtZFBCdWRaaTFNVFdXeGwxa1FwckV4VmRzWmdZd2ZIVFdpSzZXSmZILVctRGptYU1MdzZqUXVLTldwM09Jb1hhWnk3NUxWTWdYLVZSRFVDSmFRQWR3Y0ExazN6azNWbUZjV1NOS0FCTTFIZTFlaG1KYWdMTmNNcksyTjZPbXUweWJiTG04YVRSbFpYVHpTREhnanhJTnBCdW9RcDc1SmJVZFRWYnFfZmpPSEZEUlVtZnV3SlZiYkd1MU1zY2RGbndhOGJqR1paLVctcmtKSGRVR0RHVmhPMUYxOA?oc=5",
+   "fuente": "Revista Semana",
+   "fecha": "2026-12-04T14:46:02.000Z"
+  },
+  {
    "titulo": "Comisiones económicas aprueban ‘Ley de Rescate Económico’",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMUdrMzNCVEY5ekM5alFGMlZHSmgxSlpsRUFWZlBQbFlsck1waVY5RXYyWmdNeERlaXRjUlU0ZDBYeGZUVnV6Tkp1Y2IyNTNULVZ3c3JueTZTSmM4MGxlWWpfMU1IR3RCRVpBRjJDb1RUOVFuQjRVODZnNkxKMkNSUF93RkVKQ0ltXzdyUFM4T0ZYanYwVjJUWGF2dXdUeXA0QlIzUjZuNFlQZw?oc=5",
    "fuente": "Ámbito Jurídico",
@@ -234,12 +240,6 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa05hMlFzbF8tWGpRUWM2OGIwYlJ2UjFSRU5tNjYtWkhNaUw4a2J2eUVPVDJPZU5wSkN1ZnNLZEtzRUJ0OGpKbjhoeGkxWG9IRHlsaTFtLUVRWXZDaHJRT2pJakZfX0JOTWpBLXpydTZZLWJEendLVEF5ZUNUYlJrQnpXVS1MVUo2eDk2c3JTQWx3SkdZMmFWRjQwa2NhcHMxWGlsdUd1UjdWd25NazltRjFYT2sxeWZjWFczSEVTWS1pWVl2c2RnUU5ZdWfSAcwBQVVfeXFMT2YzSFA2V3VPS20wS3ZiVWdtQkxmWWtzNUpvYmdZX2VWYXJ0Qk8xZ0xId1Qwek9sTFE2SjJzNW1BaHZIRWUtZEduVE9pWU9GclRVcURuYWpJVWNRR2RZOHE4U2ViaThrWFlDaTB2Z0lYUEZWM2huS2hLZHBfdkxTdnZUdlhhUVlhV0gxTUp4UFo2YlBQYUlUMGs5X1JDejFEcTcxZ2JGMkJXZ1hfZ3NCV2ZkRHhzOFRGNDBfRkNSWkUwajJ3OXdhQktLSWhY?oc=5",
    "fuente": "LaRepublica.co",
    "fecha": "2026-12-04T11:35:27.000Z"
-  },
-  {
-   "titulo": "Ley de Rescate Fiscal pasa su primer debate: aprueban sobretasa a grandes empresas y revive impuesto a la cerveza",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZGd5ek1rSU9feFhaSE5hdUJ4SVF3d0lzX0FtTFd1NWZmYzhaTjBmdjFiTWhNLWtqQVV2TzJBbUxIaVA2WW5PdmRwOHdVMGNVNlMzdlpkM3NtS3FkSXh4SXZyMlJDRjJnOGpPQlVFNUlPYUhsTkZJM0Y0LXV6WF9IbDVnMkNQRWtLeG9QUll6Q190YmIxMmN5QjNPMkw5WVFITmtEb1N1YlIzSno2clQ1TklleEdnUDRxd1RRTVlDSHdtSzJsb1JpdjlLTFpVMzVjVVF2STZScThQRllIemZZNi1qeVNzcmxfdFdONTlFb3c3SUlIRVHSAfsBQVVfeXFMTTVic0Y1azh3S0tacUVyU3JDeFRDQ3U3QVQ2SmhoNnF5amVUd00zdmFMcXdyTFJfTjBKYXV2ZmVheV82UGxhT0NCbUY4VVBmU09QTFNhY0phNGgwTFNVOHBPdDRMeFBNOG9za2VhYWdzZGlLbWEwSjYwR3EzbHpuWHRTeW1Hc0VWdFc2bXBqRGxiTThncHU4SjdQX2hlcE9aQTllYVdhX2piUk5jeDdzd2x4TlBhUXdlb3BzZExfLTN5aFp4UHhKYTd0SFBCYlc3WjhMSnZzdUJSblZ2Q3RFUC03amlneF9GZTlUa1d1TlFfRHRJb3J4Z2VUbmM?oc=5",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-04T11:10:25.000Z"
   }
  ]
 }
