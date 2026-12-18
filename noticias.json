@@ -1,11 +1,41 @@
 {
- "actualizado": "2026-12-18T01:51:26.781Z",
+ "actualizado": "2026-12-18T07:27:36.622Z",
  "noticias": [
+  {
+   "titulo": "Senado aprueba la Ley de Rescate Económico: estos son los cambios en impuestos, salud y gasto público",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1dYWkZxR2lDVHhTRTFkYkQxdHdybnRlQlFaeXgxODYyRDluWFNudExmUENXcEtNa2hzZDdGdnd0VG9jcXhRRXhyYUJYSnhVMGVRU2RmQjZSb2pmNGdCQlhTQ2VxLXVRdldQNW1aMGZ6X2NWczBIYXRiUjVhNTJ0Zm5PYjlLQdIBhgFBVV95cUxOR2ppWjI3MW1uRlRUcHlIMUdSLVpTWlNpT2xZcjNvWmJMLUF4QVF1a3VjdDlKX3NmRjJvUTZnd0FjcHNKSVo0dURsemhUTlV4YkkzZWZ4TjJoZ1RRbVhycncyTmpvZ21XczlyemRuSjZwUDFHNDZIOEVnNGFKQk9iS05GZDI2dw?oc=5",
+   "fuente": "La FM",
+   "fecha": "2026-12-18T06:22:30.000Z"
+  },
+  {
+   "titulo": "Ley de rescate fiscal: los cobros que siguen vivos",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHOS04OUc0bC1aUXJNLXRGRHlud1p5UElSdFU2c3o4dEZRenBJaWVBb1pHTDdBWHNRTE5wVTBWY3d5VlpaMDFjeDNRVnpRN0ZQel9NSzBQRFY4S1Y4LVJSbjdZangxdGxVRzZpZDdTb25YVFhtU2h5eE5B?oc=5",
+   "fuente": "CW+",
+   "fecha": "2026-12-18T06:00:58.000Z"
+  },
+  {
+   "titulo": "Ley de Rescate en plenarias: los cobros que se salvaron de su bolsillo y los que siguen vivos, de la cerveza al SOAT y los conciertos",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQV2xTOHJCVFhTTWJIc2xvaXBHRUV5ZTJ0UldrZnVpem1zUi0xTmRkRGhKb1pMSnFYVW4yYzhMeFp4X0JCMTFiQ2FfODlvaWZzMFhXTmJKVndxcVhIb1FoVmFVWlVvWmt0aVR5TmlRZHo0Z0Z2anEtX3FQWGdOZGplc3pzVG1JV1pqZmhoSXZBc3ZoLWlwWncwYmkybkxyaWhxaktwSVM3TFM1MXkyT2FhdXlYUGpkcXR4UTRXNG84ZFJwTFU5Q0NJM3JURlc3cG8ybjZId09PUEhIQllGVzlpYW1VanNiVzJCa1RMYWEwUkd2Uk04VlczWjBvYWtTSlZBazRR0gGIAkFVX3lxTE1OZ3dsWHluNGY5VzVlUVJ6bElJU3BnUmQzTzVWeXNCSEVlclhaaWxNb3ZUR3FpbjNTTnVYeGVyQnVIODY1anlQV3hOcnUwZ3B0MUxRampIWEJMYm1QSlV6OGN5bnNzTklJcTRDNXNhTXFiY1U4UWNpYVFJV1d4am1FRHBHaElqNndObFU0bmpGWG03ZHpwcDQ1MldLNDF3M2VJbEZFcG5MWFlLaXN4VUd1LWwtQkFHckVjeU9jVGpFV01GZDQ5aTZzNV9JN0dncHBBU3FIZjJDb0FneUZDTDRCeGJZLUhwTzhvUm83OUliZTRMNE96czVkaklENGpmZm1vS2hGV2J5Rg?oc=5",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-18T02:17:30.000Z"
+  },
+  {
+   "titulo": "Instalar paneles solares costaría más con la Ley de Rescate: perderían la exención de IVA y pagarían la tarifa plena desde 2028",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVjVQeDRZb2RwdmlRUW5JYTlDcTJ3UmhjazVTcGVXR0cxNllPUks4RGZMS0lXQmVYVUJIY29DNFhrMGxWazdwM0N3aVpaZGprQmFQcFJiYVFTRHdyd3BlSkFLTlNFS3NQMGV0MFBvQ1JzRnN3UTRvdGtLSTJxdXJ2Q29pUWhaYUgtQmRtU0UxQVk4SHplUlNzcHJiOE94d1dHeGhYLWw3NTdKMWd6ZVRqV251Qmc5b3hkNmtLQWd4Zm43ZEJwSGhzM0VjZWFrYWwzQkRYeGNWMHdTY0JhblA3cS03aXlTbGRsYWJ6bmNiWGVXSGdUWGfSAfsBQVVfeXFMTWRyLXpfUS10Tk9rTVdoLVZfNjhINTZaVmFEMm5GWTUwNG10M2JqUTRCbkIweExrYW12MURadEhjbDFZQ3RkbWtWRjJLOGpyU2pKREtNVjhJZjZpUVlXS3ZXY0RVdjA5NlRPSGdLdVVHWTRIZE4xRHJ6TXBfczFKMXlHd2VBbnZ4VU5tbUZOMGU3ZERadFBhVlRvZHl3ckZBNS11RlVZSHBkTDdCckRkV2tMRjJSOVJ5Qm1JajQyZXU5VjZWeHduM2FrSXhnOGFCOVJ3WkRmcFBPQVlxUFJZajVCNzhERjdfUDFmZ3F1N0N1WGFxemx3WXBZMEE?oc=5",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-18T01:45:53.000Z"
+  },
   {
    "titulo": "Boletas de cine y espectáculos de más de 210.000 pesos se salvan del IVA en la Ley de Rescate Fiscal",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOczA2U1Raa2YwN3E3eVEzc2N4RWcwZjFzcW9TY0dBdl9WaGlzUDZXdkk0UmZ4MV9FSXdsMVg0V0x3eUgxTkoxSXRpRUNaNFlfMmZlVEp4bGNMQWROem94UzVrMHRaWEwydG1zVEhnNHhXS194R19tX0JGMzlNeGhqaFFsbnpZc1VqaDBnTUpEVkQxQ2F5OXk0RWZfdFBKMl9wVzRkbFpKWWNiMGQyR0MzSU5nTUZzX19xaTAxaQ?oc=5",
    "fuente": "LA RAZÓN.CO",
    "fecha": "2026-12-18T01:23:02.000Z"
+  },
+  {
+   "titulo": "Senado aprueba cambios en el IVA y nuevos impuestos para licores, vehículos eléctricos y plataformas digitales",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNzNabnZFSWwtS0hFOHAyWUFhWmlsTkMtOVNwSHN0X2Q0b0dNcW9scmJDeWhBX014RDlaZ2ViM250bEM4VUduZ1BRT1I1N1JScXByUmtvZi1WN2owXzJ3NXVUWDZnWkFRbHVsV05HNGJCS2dNNHpwcXhpZHl4M3R5b2s0eHRsTGhjNm5YLV9ZWjdHdFFSVnJnZ0tGUDFfckxyQjJpQzdYcUdNVURlcy1tQUFWbUJCYjZiNzhscUtKUzk2WHUtcXAydU0yUEJYUHhoVTR4bjFsWlZXNEtMU0VQRjJzeEdGRkpBaXFkdzlVX2dVaG5XOS1HWWc1NUZiM0xOUEHSAYcCQVVfeXFMTkxRUEFrMG1YMEpBVWs0MkRqa0tnSTVrRHczU2F6UXhTbEc3YURXME9XVmFIcXVRMURZTWNRTVBGSUF3UWU3cjBmVjRDRzB4R3Q3cTM2aE1JMXZLTEN3RzZtSTU5WGJzUTJaMEVLTFV5My1BNWpxVGNBT1pnbGdKaEd1dGMteFgxRFV3Z20zZnNHTXhhWXBfZmRWSjY5SnpJRTk3OE94TFBXTmhwcmw2LVlCRGJMUHdHTnJBMGIwTDhzZ00xd05jYXEtSUE3UXdRXzRTXzgza0xYVktlb2UxWUcycGhwZWI4LW54czZGbk5iRVNjOENxN3lkZy1xdWU4Z3FTNGtEbUk?oc=5",
+   "fuente": "Revista Semana",
+   "fecha": "2026-12-18T00:24:45.000Z"
   },
   {
    "titulo": "Ley de Rescate: Senado aprueba gravar compras en Shein, Temu y otras plataformas electrónicas",
@@ -210,36 +240,6 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNelJkRWs1Q3FQbXhIblZYNTdwcTFudkFOZTlKQWxGZWpmdUFEeUloZS16d05BMUo0RHdzdGhhRGprX1MxZ25ReDZCMnNocTZGZ2Y2eTE2dHAtVG5aUjVsVmZPR3FkakUzQ25sbXFjakMzMDhCTDlILWNjc3J0U0M3V0ZEV0NBdE5XaGd4SndCYTF0S3JXanlwTDQ3ZjdwUVA1bnJWN3FlSVd6VDM5UnhkbA?oc=5",
    "fuente": "El Nuevo Siglo",
    "fecha": "2026-12-12T15:35:01.000Z"
-  },
-  {
-   "titulo": "Proyecto de Ley de Rescate Económico en primer debate: ¿qué aprobaron las comisiones económicas?",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLVNBT0Nja2RJV3B0NkFlTkFWRDljajRYTEU3Ml8yT29qYUlXbHVYU3ZIMXZJT0huV3NxTm8xbV9udWxXSERWQlpCbV9YNU1DZzBhZ2Z1Q2Y3TlJGcGlmOTJJR00xRXVmSm9WMXJzRlR3a2dtRFZIQTBWWFg0cWo0ZGRqWnFvLUpWbDFJVXlOZ0RLX1FPalZjZG4wT0dBVHYyd1lZZWZXRmJ1WEVObmpvRkFqbHIxSlRpc3c?oc=5",
-   "fuente": "Actualícese",
-   "fecha": "2026-12-12T06:37:46.000Z"
-  },
-  {
-   "titulo": "Iva-a-conciertos-y-mas-impuestos-ley-de-rescate-economico",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UNkFhWUVpVGZaXzEtNFI4aldObS1jTlVxcExtYWlPbndzUGd3clFZUVRTWk4wdEpGSGRJb1dNN29FZWhkTmJPd3dKdUhORHczdUtvVEdzX044Y2k0OEhKMXQ5cDVpUEdJaHp1cERGakJJTTgwNXN5bEtIX3piQQ?oc=5",
-   "fuente": "Revista Diners Colombia",
-   "fecha": "2026-12-11T22:07:15.000Z"
-  },
-  {
-   "titulo": "Empresas de turismo piden que el IVA de la Ley de Rescate no se cobre a los viajes de extranjeros ya vendidos para 2027",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV05OSHdqRHEyNGx4VWxuLTRwWkQ0b0VMYW5HUG5rZVdIVEh1TUxEdUJPV1RHV2dXZDBERnhnSk5FWTZBcWpRTlo3eU53ekY0LTRUYWQxVVdDY2JBOFF1YjdKMmQ3Ukg5eVgweDI5TTFGR0gtanpkc2V0NXdBV1EwZnJNYzRwUmRHQWJBc205d3BwS2pvdGhSMXE2TzVpRV91WnZlSzk1Z1p5cUJhWjhDeHZGdGFteEhRelpXNXpGX0VWWWNHQXYwU3JSalpLN0VVWmEzUkhZb0lTUWZ1cmJZbmE3c01jZm1RYng0LdIB8gFBVV95cUxNZmhOQUo4TjlDU21vUjVRSWdDeGMyR1IyZHJBQmZHWFp4RU5lLWRpRV9EaDVGeXN5V3hZTkFobHJ6YUdtYUl4Z0VidzlWOXVJbkNnYlRwZ09IeGczWGZrNWdWeE1DdHM3WFQ2TTVGZkltWmNzRXJhaU9hN2pKZHlIbFRIUnBhM2c3b3I5d0hLdjFTeHJpXzJsMHRxZUw0Vk5LSVlwQ3NwaXhmOGFvcEVPeVlfMGtZYkRHNDZrckpwTlBpUE45ZVppR2FGak80Y0JHWmpBbzdfaTFEZnZncXhiYk10OFVOcTN5bnlNMFNPSEhKUQ?oc=5",
-   "fuente": "El Tiempo",
-   "fecha": "2026-12-11T21:55:35.000Z"
-  },
-  {
-   "titulo": "IVA al turismo receptivo en ley de rescate podría encarecer viajes a Colombia y restarle competitividad regional",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNc1I3dEJVWHF4R2t2ZTdtS3FYeHExWlNJQ1VCc3RXNGlNUC1LZ3lOZGlQeHljZURYdWtSQUdKOG5qdjRkdDloR0RoV0FSa2swWVE1WmZMMEQ4ZldJUERTZ3ptSG94RXFEdE1kSW1aUkYtQXdaeWg4cks3T2swWkEzMjFwNnhzZTh3TFBiSHdSaTZfSnpxem8tdHMxczA3TXRDcS1uNEg4ZEVXckVwSUFHTjQ1cmFaTG9qTDc2dEM2R3QzdFlIVzJIeW84WFpNZlBRNjM2Y2p5eHM3TGh0YjhudXhvWGsyLV9aS2VNOVZoUC0xdVliMmfSAfsBQVVfeXFMUGxnNEV4WGdDUTN3RFpaTnpIMWlpNTFCRWxVN1B2WVZ2cnY4VWR4bW5HRkZtSkctSmZXdkpYdTNMMFdLUHNFNXNIQUFDWkwxSUR0ZUxWMi1zVzRtM1hsVmhkdkduNzJMdUVmbHBIdUdJOS11X2FRWmg0eWJEbnA1clZIVHFIU0ktajRxNnJfeXB4dy1CX25CUF9YWUpqbHVBRk5rMXNfajhKRkEwN0RpNHlzN2ptUW90MV93cHlpeE9jbUI1VXB6N0dpTlBWTllpY1ZBcGxWZDhWOTFMcl9RRHNpMFRLQUxYa1F5czRxem10dWtHR3B3ZlVBX2M?oc=5",
-   "fuente": "Portafolio.co",
-   "fecha": "2026-12-11T15:43:59.000Z"
-  },
-  {
-   "titulo": "Ley de Rescate Económico: cambios propuestos en el IVA al software en la nube",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbVVKbFNsUFNMazU5UnM1VmdERDZKaTR4eWZYTzdsd0NBZTYwRmtELTY3MGY5eWFEQlBBLW1nRFV5a1hYS3hlcjBfcHdJNlByZFBvWUFUR0V1QzI0Tm9rb3dRaEdHMnZ6cE0zc2tGbFFpSnh4OF93b1p3OWRaN19QeHY3Tk1lMnZ4dlFtLUc4bWNNcndYVzVPcVNwWGJfQURUWm1r?oc=5",
-   "fuente": "Actualícese",
-   "fecha": "2026-12-11T13:02:41.000Z"
   }
  ]
 }
