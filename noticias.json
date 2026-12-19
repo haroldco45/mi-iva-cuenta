@@ -1,11 +1,23 @@
 {
- "actualizado": "2026-12-18T22:56:15.737Z",
+ "actualizado": "2026-12-19T01:48:41.969Z",
  "noticias": [
+  {
+   "titulo": "Software, nube y páginas web dejarían de estar libres de IVA: así cambiaría el costo para pymes y emprendedores con la Ley de Rescate",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZVhxRVQ4QkxMdDRLSk9NSlY3cnVZdnZJdmdCSGtLTEV3MFZrenY5anBQYjhuZG5MTk1PZ0ZVeWxvX21MTHpidzhuODlQX2VsZ2JTRTlhNDk4UlpMWDlyX2lkY2pvQzV2eFlobjZjZkcyeG1rYU5UNzBNU3lpNzZlY1dWbWVLS1NZcmlNQU1LWGJQT29HakxJV2NJVVJ1YVZtSWNlY1FJYmo5U3JKTkNHbWlWSjJFMm1OVVd2dURDckpwSlhDSm1vZzlKRHZGcFozT05uUElDeWc4d1hfWVNiZWhSbUs3c3ZzRXVtVncxOVJ2QndVVGI2X2JNWlNtTmdacUd30gGIAkFVX3lxTE44TkhZcmFPLVZQUXFkQ0szSE5peFdraG1vUmhLclpqNEpQNXZoU1AxY0psVFgzX2NjM3kwNHBad214dFdPRUtfWjJyaUtldkhQWTJVTWZKLXVOOFR0Ql8tUnUwSTc4V3JLaUZHYXRvMl9yS08wUlZuNWJickZfemFtQWdhUDlzVDU4WFZQc2FWYnkwMEZ0d216NFkydkozYUFwT1pSRnBOVFJWblEwdTcxbEJnWUdad3hLMFkwR25rcHlUOHF1Tmk0YUVGTHJ3YTg3ZGlJVWlER2p2ZG1BRTlKQVFhSXBKYUdidzRMdkw3dzNkd2t5cGwzS1NFZDdMazVDMnFVV3RvMA?oc=5",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-19T01:32:54.000Z"
+  },
   {
    "titulo": "Ley de Rescate Económico: carros eléctricos e híbridos pagarían más impuestos y perderían beneficios tributarios",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcXFPQkszbXBKYXczQWdlVER3SDdsQk9tYTRtY1I0NUFub241bldnUG56Z0lTYXM0WmlIOG50WVAtdy14Rko1eGYwMWFWQ0FYQU1RNFgwTUdQeFhqazh5MGZmMDFsMHZFNzRNcVcwdnNGQjAxSkdnOUh6ODJmNUh0ZjBwZG80X1VydWNUNnE3VFpxM205NFZvYjFiVElFUk5RdkJtQ1ZHYVE1VC1kaTl4ZWVmZEh2T2FqdkZsRXNGZEV5SFJrS2JpYmhMU1dXa0xPaXVUM3Zn?oc=5",
    "fuente": "areacucuta.com",
    "fecha": "2026-12-18T22:08:21.000Z"
+  },
+  {
+   "titulo": "Alivio a deudores de la DIAN, IVA a paquetes del exterior y cambios al 4×1.000: así va la Ley de Rescate en Cámara",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEZmZThES2ZjVU0yUjRPTndWSzlxUjRWSVdmZE40THZVQTZCWnBNNFB4bkwwOWVnOHREQVptdmtnMzk2QmlFaVpoaWFqRlFzQl9iSVctcFFjcVVPOXZrakpab25VM2E0UTZqUVRrNVJMazRCWjlwd096eGM4TkdPdjRvUDAxWjY0ekdTSk9hNEhyUDJ6eE9VNmNzbEFKTVlkblE3eE5iZEJvQVpsV3VkN0pqb3NaV1RNVzUxUHBoTU90OVhvTkhsaG1vY3I?oc=5",
+   "fuente": "LA RAZÓN.CO",
+   "fecha": "2026-12-18T20:43:56.000Z"
   },
   {
    "titulo": "El Senado aprobó la Ley de Rescate: IVA a híbridos, licores y compras en línea",
@@ -224,22 +236,10 @@
    "fecha": "2026-12-16T20:55:00.000Z"
   },
   {
-   "titulo": "Este es el impacto de la Ley de Rescate sobre la compra de carros eléctricos e híbridos",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXBPdXlad1o2ODJVUHlvMllFQllIRkFwX1NIZTRKYUpja2wwSmpJMTluR2E4OFdldjZZUmlGa0RPQ3EzMExISExYS1YtUzlQdVF0dmNxalBSdk8wN3JRc1Zuc2NEWWpXQnNfQ3VLQVhHOEh3aHhDSk1WTXZ1WWZxMFhCeXIzSGZ0RWNMYWRFbm1lWHhlcnZDR0EwWmI4dHdSOVB4aDZGd0hoNlpjZ0RqTE53SWVhcjA3eFFYQkdCUHJsMzUwVXZrOERaQdIBywFBVV95cUxOXy15LS1rNG5xNWhsUTFPdEJmbmhIcmgzMmpMZUZsM3prM0dHaHRRTExRY0dvdzhiYVBvQ3JfY1pUZlZXd1htZXdpZFFjVC1rRnMydVlMTGllVTROemJvazBkbVRaNFNNcnZiUUdaUWlPNGdyUUFCT3BlaTBVdVEwRFNEdTVNbGNXZU1kRjVYVWdjYi1EOXRuRmtwRWZvZkRMcmNMTEI0TDZPRFM0Nm5yQWxVMUFCSVZBa3RNcmtsQXhLVVdja1VVWUdmOA?oc=5",
-   "fuente": "LaRepublica.co",
-   "fecha": "2026-12-16T18:14:51.000Z"
-  },
-  {
-   "titulo": "Alarma en restaurantes del país y del Valle por ponencia de Ley de Rescate que omite el IVA descontable: 'El corazón del problema sigue intacto'",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQN0w4bDJQRE5aRTVGQVlWR1FUVFZqVXYyMzlwdkJuODdaS1Y0c3hwQjZTbUJKd290V2t4bXBlVjV5UlZYV3Z4akdYWmtOUE5KVlA2SmRJSjZ4WVdIeTltaW93TFcyTWxodTVhSkZNQjZYMkJqUWpoclhLM0RsZlVuaEdwd1FOZFQ5bnQ4U1hldjd3ZmcwenFfSlVLSVF2ODJpeTBxNndqWlVmSHpQeVdyMF8zcnkyaHBWNF9xalNQWXd2VGZENGRLeWNTQ2U1NGpnT3NUdUFzM29IUnFhTWR4OVZqdWIzVmp4cVp4U0ItZE10M2w5X2U3OVFORF9kanVuZ0h5TVFSVFlSUUZZVVdLWVZCdUhQT3PSAZwCQVVfeXFMTk9iZUFmN3djdFRic0dSbUY4U21kQjZLY3pCZkhFUUctNVlEd0JYeGhnZ0o0UUIxamg1WEVTbmp5aGp5VFpkZ1dNblVadjZ5MVc5ejVUVlNPaElVLVJXelY0RW5IaUpqMERPMDg4eTBJWkpVMkNwZTdzaTh5cUJ4eTdhUlFYU21zaHNJX2FuQktNM0V5YXQyaXBoYUUzUXdpQWxoRm9GZUlTSVJqa3hJMmRHc0hOVmlia2xxczdtcHA0aGlseTdWYUxEaTJrY2VSSUtjSndWbXRKeDJSTEJONklVMUVtY2ZmOUhNZkVFWlI4emVCdFQ5UVVfTXo4bkdyNkFLbnJsamJrNzBQWkRnb3MtY2twOWw2X21nU3c?oc=5",
-   "fuente": "El Tiempo",
-   "fecha": "2026-12-16T14:07:00.000Z"
-  },
-  {
-   "titulo": "Alarma en restaurantes del Valle y Colombia por ponencia de Ley de Rescate que omite el IVA descontable: 'El corazón del problema sigue intacto'",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQN0w4bDJQRE5aRTVGQVlWR1FUVFZqVXYyMzlwdkJuODdaS1Y0c3hwQjZTbUJKd290V2t4bXBlVjV5UlZYV3Z4akdYWmtOUE5KVlA2SmRJSjZ4WVdIeTltaW93TFcyTWxodTVhSkZNQjZYMkJqUWpoclhLM0RsZlVuaEdwd1FOZFQ5bnQ4U1hldjd3ZmcwenFfSlVLSVF2ODJpeTBxNndqWlVmSHpQeVdyMF8zcnkyaHBWNF9xalNQWXd2VGZENGRLeWNTQ2U1NGpnT3NUdUFzM29IUnFhTWR4OVZqdWIzVmp4cVp4U0ItZE10M2w5X2U3OVFORF9kanVuZ0h5TVFSVFlSUUZZVVdLWVZCdUhQT3PSAZwCQVVfeXFMTk9iZUFmN3djdFRic0dSbUY4U21kQjZLY3pCZkhFUUctNVlEd0JYeGhnZ0o0UUIxamg1WEVTbmp5aGp5VFpkZ1dNblVadjZ5MVc5ejVUVlNPaElVLVJXelY0RW5IaUpqMERPMDg4eTBJWkpVMkNwZTdzaTh5cUJ4eTdhUlFYU21zaHNJX2FuQktNM0V5YXQyaXBoYUUzUXdpQWxoRm9GZUlTSVJqa3hJMmRHc0hOVmlia2xxczdtcHA0aGlseTdWYUxEaTJrY2VSSUtjSndWbXRKeDJSTEJONklVMUVtY2ZmOUhNZkVFWlI4emVCdFQ5UVVfTXo4bkdyNkFLbnJsamJrNzBQWkRnb3MtY2twOWw2X21nU3c?oc=5",
-   "fuente": "El Tiempo",
-   "fecha": "2026-12-16T14:07:00.000Z"
+   "titulo": "Votación en vivo: así va el recaudo de la Ley de Rescate en el Congreso",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc2RsZ0w3bkJseVJiT2UtdTJMZ29fYm9RLVlkX0hHU19rbmkyLW1RWVc2SVlHSWFIeHU1TG8wbENVbXdySEdNSEt4RnRWcVlxN1BENW1Ed0s3N0JlYmE2OTU5cUFnRmFsVGlHZElwNWR2anhpczBmVWllSWRZaXE0OEFEUG1hMXZMd2dJUE5faGJBVDJtQ2NDemkwVllacXdFMGZ6OVR3ZHdlZmxQXzZqR3pZY1A3QQ?oc=5",
+   "fuente": "La Silla Vacía",
+   "fecha": "2026-12-16T20:27:47.000Z"
   }
  ]
 }
