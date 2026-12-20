@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T08:50:21.819Z",
+ "actualizado": "2026-12-20T14:56:33.882Z",
  "noticias": [
   {
    "titulo": "Ley de Rescate Económico encarecería los paneles solares y favorecería a empresas de petróleo y carbón, advierten organizaciones",
@@ -194,6 +194,12 @@
    "fecha": "2026-12-18T10:00:00.000Z"
   },
   {
+   "titulo": "Proyecto de Ley de Rescate Económico 2026: análisis técnico de los cambios tributarios",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vYXFVVDhmSjFaRjZvUExlcllFa1loX3EwNW8zUWtpMTUweG5HMGsySWNJU0JlNnBjVDFySHJPZVJCSGRCMkRjWUROTGNJNmFyTFJUaWJGeHVkQ3ZBTk9kY0EzSzFsOExYN1ZzeXlIODVienBn?oc=5",
+   "fuente": "Actualícese",
+   "fecha": "2026-12-18T08:00:00.000Z"
+  },
+  {
    "titulo": "Ley de Rescate Económico: Cámara avanza casi la mitad del articulado del proyecto",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMy03NVB6M0x0Z3Zuc0pEbDVBVGRJNUJZOTYycVByRGE1OFZ3Sk01YWlnbnFrSGpFcVBZOXdEUVdjeVZxT3JKZjM0a0RLbng0N1J0eEd6RGhFdjFZNC1WNS1wUnlwenJqeXhNYlpPeExreGJjWGtiRnI4WnpRdHhvZU0wa1RfbDFhcDdhYWJDMWo1VUZKZlQ5RTlzUHVvZ9IBngFBVV95cUxORHJobk5NMUpOdWZQTGNvcEhUOTFfMWhtNzRMbTMtWWc0dzlTanFrLVB2N052WXptWjVwQTZ6YkM3cEpNYzNibDZkcHN6THozZTJrRzY0UHY2QnI1SXR3SWNsM05KMXpwQlhQc0Mxd1VVYU1jcFQ1SXZtY1BJSDJGSVBoMVE4N3AwNHNvc1RFcFdoQ0RXdF9xTkh3LVRGQQ?oc=5",
    "fuente": "La FM",
@@ -234,12 +240,6 @@
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQV2xTOHJCVFhTTWJIc2xvaXBHRUV5ZTJ0UldrZnVpem1zUi0xTmRkRGhKb1pMSnFYVW4yYzhMeFp4X0JCMTFiQ2FfODlvaWZzMFhXTmJKVndxcVhIb1FoVmFVWlVvWmt0aVR5TmlRZHo0Z0Z2anEtX3FQWGdOZGplc3pzVG1JV1pqZmhoSXZBc3ZoLWlwWncwYmkybkxyaWhxaktwSVM3TFM1MXkyT2FhdXlYUGpkcXR4UTRXNG84ZFJwTFU5Q0NJM3JURlc3cG8ybjZId09PUEhIQllGVzlpYW1VanNiVzJCa1RMYWEwUkd2Uk04VlczWjBvYWtTSlZBazRR0gGIAkFVX3lxTE1OZ3dsWHluNGY5VzVlUVJ6bElJU3BnUmQzTzVWeXNCSEVlclhaaWxNb3ZUR3FpbjNTTnVYeGVyQnVIODY1anlQV3hOcnUwZ3B0MUxRampIWEJMYm1QSlV6OGN5bnNzTklJcTRDNXNhTXFiY1U4UWNpYVFJV1d4am1FRHBHaElqNndObFU0bmpGWG03ZHpwcDQ1MldLNDF3M2VJbEZFcG5MWFlLaXN4VUd1LWwtQkFHckVjeU9jVGpFV01GZDQ5aTZzNV9JN0dncHBBU3FIZjJDb0FneUZDTDRCeGJZLUhwTzhvUm83OUliZTRMNE96czVkaklENGpmZm1vS2hGV2J5Rg?oc=5",
    "fuente": "El Tiempo",
    "fecha": "2026-12-18T02:17:30.000Z"
-  },
-  {
-   "titulo": "Instalar paneles solares costaría más con la Ley de Rescate: perderían la exención de IVA y pagarían la tarifa plena desde 2028",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVjVQeDRZb2RwdmlRUW5JYTlDcTJ3UmhjazVTcGVXR0cxNllPUks4RGZMS0lXQmVYVUJIY29DNFhrMGxWazdwM0N3aVpaZGprQmFQcFJiYVFTRHdyd3BlSkFLTlNFS3NQMGV0MFBvQ1JzRnN3UTRvdGtLSTJxdXJ2Q29pUWhaYUgtQmRtU0UxQVk4SHplUlNzcHJiOE94d1dHeGhYLWw3NTdKMWd6ZVRqV251Qmc5b3hkNmtLQWd4Zm43ZEJwSGhzM0VjZWFrYWwzQkRYeGNWMHdTY0JhblA3cS03aXlTbGRsYWJ6bmNiWGVXSGdUWGfSAfsBQVVfeXFMTWRyLXpfUS10Tk9rTVdoLVZfNjhINTZaVmFEMm5GWTUwNG10M2JqUTRCbkIweExrYW12MURadEhjbDFZQ3RkbWtWRjJLOGpyU2pKREtNVjhJZjZpUVlXS3ZXY0RVdjA5NlRPSGdLdVVHWTRIZE4xRHJ6TXBfczFKMXlHd2VBbnZ4VU5tbUZOMGU3ZERadFBhVlRvZHl3ckZBNS11RlVZSHBkTDdCckRkV2tMRjJSOVJ5Qm1JajQyZXU5VjZWeHduM2FrSXhnOGFCOVJ3WkRmcFBPQVlxUFJZajVCNzhERjdfUDFmZ3F1N0N1WGFxemx3WXBZMEE?oc=5",
-   "fuente": "El Tiempo",
-   "fecha": "2026-12-18T01:45:53.000Z"
   }
  ]
 }
